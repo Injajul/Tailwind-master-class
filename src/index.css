@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+
+  /* BRAND COLORS — your identity */
+  --color-primary: #002F6C;      /* Main brand blue */
+  --color-secondary: #0A0A0A;    /* Black (deep charcoal) */
+  --color-accent: #FFFFFF;       /* White (pure, clean) */
+
+  /* BACKGROUNDS */
+  --color-background: #FFFDF8;   /* Soft warm white background */
+  --color-surface: #FFFFFF;      /* Card background */
+  --color-surfaceMuted: #F2F2F2; /* Sections / muted cards */
+
+  /* STATES (Derived from brand or neutrals) */
+  --color-hover: #D8F1F8;        
+  --color-pressed: #D4E0F1;      /* Button pressed state */
+
+  /* TEXT */
+  --color-textPrimary: #0A0A0A;  /* Black */
+  --color-textSecondary: #333333; 
+  --color-textMuted: #777777;
+
+  /* BORDERS */
+  --color-border: #DDDDDD;
+  --color-borderLight: #EAEAEA;
+
+  /* STATUS */
+  --color-success: #2ECC71;
+  --color-error: #FF3B30;
+  --color-warning: #FFC107;
+
+  /* TYPOGRAPHY */
+  --font-tiny: 10px;
+  --font-small: 12px;
+  --font-regular: 14px;
+  --font-medium: 16px;
+  --font-large: 18px;
+  --font-title: 20px;
+  --font-heading: 24px;
+  --font-display: 32px;
+
+  /* RADIUS */
+  --radius-card: 12px;
+  --radius-button: 8px;
+
+  /* SHADOWS */
+  --shadow-card: 0 2px 8px rgba(0,0,0,0.05);
+  --shadow-elevated: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+
+@theme {
+  --color-bg: var(--bg);
+  --color-text: var(--text);
+  --color-card: var(--card);
+  --color-border: var(--border);
+}
+
+/* Light Theme (Default) */
+:root {
+  --bg: #ffffff;
+  --text: #0f172a;
+  --card: #f1f5f9;
+  --border: #cbd5e1;
+}
+
+/* Dark Theme */
+.dark {
+  --bg: #0b0f19;
+  --text: #f8fafc;
+  --card: #1e293b;
+  --border: #475569;
+}
